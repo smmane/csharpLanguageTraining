@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoApiApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+398d20ae2b657e328f7c15a3e63876e0f6c506ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoApiApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoApiApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

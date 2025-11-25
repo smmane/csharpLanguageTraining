@@ -39,6 +39,7 @@
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/TodoApiApp.csproj.CoreCompileInputs.cache
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/TodoApiApp.MvcApplicationPartsAssemblyInfo.cs
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/TodoApiApp.MvcApplicationPartsAssemblyInfo.cache
+/Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/TodoApiApp.sourcelink.json
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/rjimswa.dswa.cache.json
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
 /Users/macbookpro/workflows/programmation/c#/aspdotnet/TodoApiApp/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
